@@ -11,9 +11,10 @@ class Custom extends KBean {
 
     @JkPostInit
     private void postInit(BaseKBean baseKBean) {
-        JkJekaVersionRanges.setCompatibilityRange(baseKBean.getManifest(),
+        // getManifest() returns a new manifest at each call: the range must be added by a customizer to reach the jar.
+        baseKBean.manifestCustomizers.append(JkJekaVersionRanges.manifestCustomizer(
                 "0.11.59",
-                "https://raw.githubusercontent.com/jeka-dev/javafx-plugin/master/breaking_versions.txt");
+                "https://raw.githubusercontent.com/jeka-dev/javafx-plugin/master/breaking_versions.txt"));
     }
 
 }
