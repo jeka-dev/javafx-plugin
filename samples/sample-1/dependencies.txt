@@ -11,4 +11,4 @@ org.openjfx:javafx-graphics
 org.openjfx:javafx-fxml
 
 [test]
-#org.junit.jupiter:junit-jupiter
+org.junit.jupiter:junit-jupiter

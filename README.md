@@ -1,5 +1,5 @@
 ![_dev.sample.Build Status](https://github.com/jeka-dev/javafx-plugin/actions/workflows/main.yml/badge.svg)
-[![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/javafx-plugin)](https://search.maven.org/search?q=g:%22dev.jeka%22%20AND%20a:%22openapi-plugin%22)
+[![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/javafx-plugin)](https://search.maven.org/search?q=g:%22dev.jeka%22%20AND%20a:%22javafx-plugin%22)
 
 # JavaFX plugin for JeKa
 
@@ -14,12 +14,12 @@ This plugin adapts the `Project` KBean to simplify the JavaFX setup process.
 
 ## How to Use
 
-*This plugin requires JeKa 0.11.55 or greater.*
+*This plugin requires JeKa 0.11.59 or greater. Tested with JeKa 0.11.71.*
 
 1- Import the plugin and activate by specifying the following properties in the *jeka.properties* file.  
 
 ```properties
-jeka.classpath=dev.jeka:javafx-plugin:0.11.55-0
+jeka.classpath=dev.jeka:javafx-plugin:0.11.59-0
 @javafx=on
 
 ## Optional. By default, this uses the version of the project's JDK or the running JDK.
@@ -34,6 +34,8 @@ org.openjfx:javafx-controls
 org.openjfx:javafx-graphics
 org.openjfx:javafx-fxml
 ```
+
+From JeKa 0.11.60, this file is named *jeka.project.deps* (*dependencies.txt* still works, with a deprecation warning).
 
 3- From here, you can now code your application and execute it using one of the classic command:
 - `jeka project: runMain`
@@ -50,9 +52,9 @@ Any Jeka user can install your app and run it efficiently from its Git source re
 
 To install and run a JavaFX app stored in a Git repo:
 - `jeka app: install repo=your_app_git_repo_url`
-- `jeka app: install repo=your_app_git_repo_url#0.1.0` (to specify a Git tag)
+- `jeka app: install repo=your_app_git_repo_url tag=0.1.0` (to specify a Git tag, JeKa 0.11.70 or greater)
 
-This builds then installs the binary in the PATH of the host machibe. 
+This builds then installs the binary in the PATH of the host machine. 
 You may create a specific desktop shortcut for convenience.
 
 **Tip:** Use the [catalog](https://jeka-dev.github.io/jeka/reference/kbeans-app/) to give visibility to your app.
