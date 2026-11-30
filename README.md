@@ -26,7 +26,7 @@ jeka.classpath=dev.jeka:javafx-plugin:0.11.59-0
 @javafx.version=25
 ```
 
-2- Declare needed JavaFX dependencies in the *compile-only* section of your *dependencies.txt* file.
+2- Declare needed JavaFX dependencies in the *compile-only* section of your *jeka.project.deps* file.
 
 ```ini
 [compile-only]
@@ -35,7 +35,7 @@ org.openjfx:javafx-graphics
 org.openjfx:javafx-fxml
 ```
 
-From JeKa 0.11.60, this file is named *jeka.project.deps* (*dependencies.txt* still works, with a deprecation warning).
+With JeKa 0.11.59 or older, this file is named *dependencies.txt*.
 
 3- From here, you can now code your application and execute it using one of the classic command:
 - `jeka project: runMain`
