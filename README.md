@@ -14,7 +14,7 @@ This plugin adapts the `Project` KBean to simplify the JavaFX setup process.
 
 ## How to Use
 
-*This plugin requires JeKa 0.11.59 or greater. Tested with JeKa 0.11.75.*
+*This plugin requires JeKa 0.11.75 or greater. Tested with JeKa 0.11.75.*
 
 1- Import the plugin and activate by specifying the following properties in the *jeka.properties* file.  
 
