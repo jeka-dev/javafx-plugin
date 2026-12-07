@@ -14,12 +14,12 @@ This plugin adapts the `Project` KBean to simplify the JavaFX setup process.
 
 ## How to Use
 
-*This plugin requires JeKa 0.11.75 or greater. Tested with JeKa 0.11.75.*
+*This plugin requires JeKa 0.11.77 or greater. Tested with JeKa 0.11.77.*
 
 1- Import the plugin and activate by specifying the following properties in the *jeka.properties* file.  
 
 ```properties
-jeka.classpath=dev.jeka:javafx-plugin:0.11.59-1
+jeka.classpath=dev.jeka:javafx-plugin:0.11.77-0
 @javafx=on
 
 ## Optional. By default, this uses the version of the project's JDK or the running JDK.
