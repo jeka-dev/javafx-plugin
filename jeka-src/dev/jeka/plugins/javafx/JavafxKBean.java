@@ -7,7 +7,6 @@ import dev.jeka.core.api.file.JkPathSequence;
 import dev.jeka.core.api.java.JkJavaVersion;
 import dev.jeka.core.api.project.JkProject;
 import dev.jeka.core.api.system.JkAnsi;
-import dev.jeka.core.api.utils.JkUtilsString;
 import dev.jeka.core.tool.*;
 import dev.jeka.core.tool.builtins.project.ProjectKBean;
 
@@ -99,12 +98,12 @@ public class JavafxKBean extends KBean {
     public void info() {
         System.out.println("JavaFX version       : " + effectiveVersion());
         System.out.println("JavaFX lib classifier: " + fullClassifier());
-        System.out.printf("Execute %s to get the JVM module options.%n", JkAnsi.yellow("jeka javafx: jvmOptions"));
+        System.out.printf("Execute %s to get the JVM module options.%n", JkAnsi.colorize(JkAnsi.Color.YELLOW, "jeka javafx: jvmOptions"));
     }
 
 
     private String effectiveVersion() {
-        if (JkUtilsString.isBlank(version)) {
+        if ((version == null || version.isBlank())) {
             if (projectKBean.project.getJvmTargetVersion() != null) {
                 return projectKBean.project.getJvmTargetVersion().toString();
             } else {
