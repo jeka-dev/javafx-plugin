@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/jeka-dev/jeka/master/docs/images/plugins/javafx.png" alt="JavaFX + JeKa" width="360">
+
 ![_dev.sample.Build Status](https://github.com/jeka-dev/javafx-plugin/actions/workflows/main.yml/badge.svg)
 [![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/javafx-plugin)](https://search.maven.org/search?q=g:%22dev.jeka%22%20AND%20a:%22javafx-plugin%22)
 
