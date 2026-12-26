@@ -28,6 +28,11 @@ jeka.classpath=dev.jeka:javafx-plugin:0.12.0-0
 @javafx.version=25
 ```
 
+`@javafx=on` [initializes the
+plugin](https://jeka-dev.github.io/jeka/concepts/kbean-lifecycle/#which-kbeans-are-initialized) automatically, on every
+run of `jeka`: the JavaFX libraries of your platform are added to the project, and its application runs with the JavaFX
+modules.
+
 2- Declare needed JavaFX dependencies in the *compile-only* section of your *jeka.project.deps* file.
 
 ```ini
